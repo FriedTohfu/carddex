@@ -2,15 +2,15 @@
  "en": {
   "v": 1,
   "src": "gg",
-  "built": "2026-12-01T17:55:02Z",
-  "count": 21824,
+  "built": "2026-12-02T23:52:47Z",
+  "count": 21822,
   "file": "fp-en.json",
-  "bytes": 2328129
+  "bytes": 2327910
  },
  "ja": {
   "v": 1,
   "src": "gg",
-  "built": "2026-12-01T17:55:07Z",
+  "built": "2026-12-02T23:52:48Z",
   "count": 27695,
   "file": "fp-ja.json",
   "bytes": 3045197
