@@ -1,11 +1,11 @@
 == en: reading card list
-   21829 cards with images, 8 new, 3 old removed
-   en: 8/8
+   21829 cards with images, 7 new, 0 old removed
+   en: 7/7
    en: 21822 fingerprints saved
 == ja: reading card list
    27709 cards with images, 14 new, 0 old removed
    ja: 14/14
-   ja: 27695 fingerprints saved
+   ja: 27697 fingerprints saved
 == zh-tw: reading card list
    2146 cards with images, 0 new, 0 old removed
 == zh-cn: reading card list
