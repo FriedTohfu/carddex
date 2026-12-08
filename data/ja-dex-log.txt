@@ -1,8 +1,8 @@
 471 ja expansions
-466 sets, 27319 cards kept from last run, 558 card pages to read
+466 sets, 27335 cards kept from last run, 545 card pages to read
 sample set: [{'id': 'jpn_m7', 'name': 'Aura Seeker', 'series': '', 'releaseDate': '2026-11-27', 'total': 114, 'printed': 0, 'logo': 'https://static.dextcg.com/content/sets/logos/jpn_m7.png', 'symbol': 'https://static.dextcg.com/content/sets/symbols/jpn_m7.png'}, {'id': 'jpn_mg', 'name': 'Mega Feraligatr & Mega Dragonite & Mega Gengar Special Deck Set MEGA', 'series': '', 'releaseDate': '2026-11-13', 'total': 38, 'printed': 0, 'logo': 'https://static.dextcg.com/content/sets/logos/jpn_mg.png', 'symbol': 'https://static.dextcg.com/content/sets/symbols/jpn_mg.png'}]
 351/424 old sets matched, 22758 old cards mapped
-Saved 466 sets, 27709 cards (27709 with pictures)
+Saved 466 sets, 27713 cards (27713 with pictures)
 TCGdex Japanese: 204 sets
 277 sets need names, 59 found on TCGdex
-Japanese names added: 0; now 19284 of 27709
+Japanese names added: 59; now 19343 of 27713
