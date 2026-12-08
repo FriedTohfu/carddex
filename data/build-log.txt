@@ -3,9 +3,9 @@
    en: 7/7
    en: 21822 fingerprints saved
 == ja: reading card list
-   27709 cards with images, 14 new, 0 old removed
-   ja: 14/14
-   ja: 27697 fingerprints saved
+   27713 cards with images, 16 new, 0 old removed
+   ja: 16/16
+   ja: 27701 fingerprints saved
 == zh-tw: reading card list
    2146 cards with images, 0 new, 0 old removed
 == zh-cn: reading card list
