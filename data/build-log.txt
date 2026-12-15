@@ -9,6 +9,4 @@
 == zh-tw: reading card list
    2146 cards with images, 0 new, 0 old removed
 == zh-cn: reading card list
-   24553 cards with images, 9 new, 0 old removed
-   zh-cn: 9/9
-   zh-cn: 21716 fingerprints saved
+   24553 cards with images, 0 new, 0 old removed
