@@ -1,7 +1,7 @@
 == en: reading card list
-   21689 cards with images, 2 new, 0 old removed
-   en: 2/2
-   en: 21687 fingerprints saved
+   21690 cards with images, 4 new, 1 old removed
+   en: 4/4
+   en: 21688 fingerprints saved
 == ja: reading card list
    27713 cards with images, 12 new, 0 old removed
    ja: 12/12
